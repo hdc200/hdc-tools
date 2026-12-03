@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "label": "v1.2",
-  "file": "HDCtools_v1.2.0.exe",
-  "size": 7214592,
-  "sha256": "9da3d1fa432c4252ad8f65c2c724ba37941f9a2ece9bbb8dda767fee06d6b1c2",
-  "notes": "2단계 시뮬레이터를 Cloudflare로 옮김 · 도구모음 자동 업데이트 시작"
+  "version": "1.2.1",
+  "label": "v1.2.1",
+  "file": "HDCtools_v1.2.1.exe",
+  "size": 7215104,
+  "sha256": "7998f47a991989b9d942c7d6073be7e0e99a568bc7b28b838b4f23c6e94fd10b",
+  "notes": "엠보드 업무도구를 고정 파일(엠보드 업무도구.exe)로 실행 — 큐비클 프로그램처럼 자체 업데이트"
 }
