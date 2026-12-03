@@ -1,8 +1,8 @@
 {
-  "version": "1.5.1",
-  "label": "v1.5.1",
-  "file": "HDCtools_v1.5.1.exe",
+  "version": "1.5.2",
+  "label": "v1.5.2",
+  "file": "HDCtools_v1.5.2.exe",
   "size": 9300480,
-  "sha256": "8645a0059c2d8fae0aefe468330d5ed7599be9967f974b748269e258bf959d42",
-  "notes": "첫 화면 위쪽에 달력을 넣었어요. HDC ERP 창에서 로그인하면 도구모음도 함께 로그인돼요."
+  "sha256": "9bc710bcb7a610a6b71cd27ec304429de35572754f8d98c8132b8aa1a848b6a4",
+  "notes": "업데이트 확인 위치를 새 폴더(hdc-tools/download)로 옮겼어요. 기능 변화는 없어요."
 }
