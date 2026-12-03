@@ -1,8 +1,8 @@
 {
-  "version": "1.5.2",
-  "label": "v1.5.2",
-  "file": "HDCtools_v1.5.2.exe",
-  "size": 9300480,
-  "sha256": "9bc710bcb7a610a6b71cd27ec304429de35572754f8d98c8132b8aa1a848b6a4",
-  "notes": "업데이트 확인 위치를 새 폴더(hdc-tools/download)로 옮겼어요. 기능 변화는 없어요."
+  "version": "1.5.3",
+  "label": "v1.5.3",
+  "file": "HDCtools_v1.5.3.exe",
+  "size": 9303040,
+  "sha256": "03cc19aded50a3f18abfcd5bd0381bf264803b705f70cdb2b4d88393d3ba92e1",
+  "notes": "버전을 끝자리까지(v1.5.3) 보여 줘요. [업데이트 확인]을 눌렀을 때 최신이면 '최신 버전이에요'라고 알려 줘요."
 }
