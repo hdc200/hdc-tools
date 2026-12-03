@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "label": "v1.2",
+  "file": "HDCtools_v1.2.0.exe",
+  "size": 7214592,
+  "sha256": "9da3d1fa432c4252ad8f65c2c724ba37941f9a2ece9bbb8dda767fee06d6b1c2",
+  "notes": "2단계 시뮬레이터를 Cloudflare로 옮김 · 도구모음 자동 업데이트 시작"
+}
