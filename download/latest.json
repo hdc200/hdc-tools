@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "label": "v1.4",
-  "file": "HDCtools_v1.4.0.exe",
-  "size": 9288704,
-  "sha256": "34ecb1723fe35ab7b3cea4308780571cc4dc93c0ee0fded39b025b4b7fed4360",
-  "notes": "토스 디자인 시스템 방식으로 화면을 바꿨어요. 글꼴은 Pretendard예요."
+  "version": "1.5.0",
+  "label": "v1.5",
+  "file": "HDCtools_v1.5.0.exe",
+  "size": 9296896,
+  "sha256": "b5a2dc69694510c88e4921d18374c4df4e897ab333f9defaa929b886d2ac97bd",
+  "notes": "HDC ERP 창에서 로그인하면 도구모음도 함께 로그인돼요. 왼쪽 아래 ERP 표시를 누르면 ERP 창이 열려요."
 }
