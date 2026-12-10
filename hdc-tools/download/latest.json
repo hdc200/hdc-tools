@@ -1,8 +1,8 @@
 {
-  "version": "1.5.3",
-  "label": "v1.5.3",
-  "file": "HDCtools_v1.5.3.exe",
+  "version": "1.5.4",
+  "label": "v1.5.4",
+  "file": "HDCtools_v1.5.4.exe",
   "size": 9303040,
-  "sha256": "03cc19aded50a3f18abfcd5bd0381bf264803b705f70cdb2b4d88393d3ba92e1",
-  "notes": "버전을 끝자리까지(v1.5.3) 보여 줘요. [업데이트 확인]을 눌렀을 때 최신이면 '최신 버전이에요'라고 알려 줘요."
+  "sha256": "b0fd0b65c3b8d5e1b6457d64f41f21c6e7a7be4142e98be5505eaac9e3f8a5e3",
+  "notes": "엠보드 업무도구 카드가 새 엠보드 프로그램(바탕화면\\엠보드프로그램\\mboard.exe)을 실행해요."
 }
