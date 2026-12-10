@@ -1,8 +1,8 @@
 {
-  "version": "1.5.4",
-  "label": "v1.5.4",
-  "file": "HDCtools_v1.5.4.exe",
-  "size": 9303040,
-  "sha256": "b0fd0b65c3b8d5e1b6457d64f41f21c6e7a7be4142e98be5505eaac9e3f8a5e3",
-  "notes": "엠보드 업무도구 카드가 새 엠보드 프로그램(바탕화면\\엠보드프로그램\\mboard.exe)을 실행해요."
+  "version": "1.5.5",
+  "label": "v1.5.5",
+  "file": "HDCtools_v1.5.5.exe",
+  "size": 9319424,
+  "sha256": "37a5d2e09edeef2630e318a5752e7bbf945a13acf9c31bcd1e37beb36386ef0f",
+  "notes": "업무도구에 「실시간 재고 파악」 카드를 넣었어요. 처음 누르면 프로그램을 설치하고 ERP 로그인 후 실시간 재고를 보여 줘요."
 }
